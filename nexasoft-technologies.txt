@@ -1,0 +1,23 @@
+nexasoft-technologies/
+│
+├── index.php
+├── about.php
+├── services.php
+├── portfolio.php
+├── contact.php
+│
+├── includes/
+│   ├── config.php
+│   ├── header.php
+│   └── footer.php
+│
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── main.js
+│   └── images/
+│
+├── build.php
+├── .gitignore
+└── README.md

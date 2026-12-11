@@ -1,0 +1,30 @@
+Run the static build:
+
+bash
+
+php build.php
+
+
+
+Generated output:
+
+text
+
+dist/
+│
+├── index.html
+├── about.html
+├── services.html
+├── portfolio.html
+├── contact.html
+├── .nojekyll
+│
+└── assets/
+    ├── css/
+    │   └── style.css
+    ├── js/
+    │   └── main.js
+    └── images/
+
+The PHP source remains untouched.
+You can rebuild the static website whenever you update the original pages.
